@@ -1,6 +1,6 @@
 # Gomoku (Five in a Row) Player bot [PNU Algorithm course]
 
-> **An algorithmic Gomoku bot using pure Python(not machine learning), achieving Rank 2nd in the in-class AI Programming Tournament.**
+> **An algorithmic Gomoku bot using pure Python(not machine learning), team project that ranked 2nd in the in-class tournament of the PNU Algorithm course.**
 
 <p align="center">
   <img width="774" height="452" alt="image" src="https://github.com/user-attachments/assets/87a806f9-097f-402f-beba-e614d70e4e51" />
@@ -8,12 +8,12 @@
 </p>
 
 ## Project Overview
-This project is an implementation of a Gomoku (Five in a Row) game AI without relying on machine learning libraries. The goal was to construct a high-performance player using only fundamental search algorithms and heuristic evaluations, demonstrating strong algorithmic problem-solving skills.
+This project is an implementation of a Gomoku (Five in a Row) game AI without relying on machine learning libraries. The goal was to construct a strong player using rule-based heuristics and board pattern recognition.
 
-The AI player ranked **2nd** in the final class tournament, proving its robust and strategic gameplay capability.
+The AI player ranked **2nd** in the final class tournament.
 
 ## Core Algorithms & Logic
-Unlike ML-based approaches, this AI makes decisions based on a set of prioritized rules inspired by the **Minimax algorithm principles**.
+Unlike ML-based approaches, this AI makes decisions with a **rule-based priority system** (no game-tree search such as Minimax).
 
 ### 1. Strategic Priority System (Heuristics)
 The AI evaluates the board and decides its move based on the following strict priority order:
